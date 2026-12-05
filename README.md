@@ -8,7 +8,7 @@ BlockedAd is an ad blocker for Android that works on the whole phone, not only i
 
 🌐 Website with videos: **[blockedad.github.io](https://blockedad.github.io)**
 
-📖 Guide: **[How to block ads on Android](https://blockedad.github.io/how-to-block-ads-on-android/)** – also in [Deutsch](https://blockedad.github.io/de/werbung-blockieren-android/) · [Español](https://blockedad.github.io/es/bloquear-anuncios-android/) · [Français](https://blockedad.github.io/fr/bloquer-pub-android/) · [Português](https://blockedad.github.io/pt/bloquear-anuncios-android/)
+📖 Guide: **[How to block ads on Android](https://blockedad.github.io/how-to-block-ads-on-android/)** – also in [Deutsch](https://blockedad.github.io/de/werbung-blockieren-android/) · [Español](https://blockedad.github.io/es/bloquear-anuncios-android/) · [Français](https://blockedad.github.io/fr/bloquer-pub-android/) · [Português](https://blockedad.github.io/pt/bloquear-anuncios-android/) · [Italiano](https://blockedad.github.io/it/bloccare-pubblicita-android/) · [Bahasa Indonesia](https://blockedad.github.io/id/blokir-iklan-android/) · [Türkçe](https://blockedad.github.io/tr/android-reklam-engelleme/) · [Tiếng Việt](https://blockedad.github.io/vi/chan-quang-cao-android/) · [हिन्दी](https://blockedad.github.io/hi/android-ad-block/) · [العربية](https://blockedad.github.io/ar/ad-blocker-android/)
 
 Already use [Obtainium](https://github.com/ImranR98/Obtainium)? Add BlockedAd there and get updates straight from this page:
 
