@@ -7,6 +7,15 @@ class Testovi(unittest.TestCase):
     def spoji(self, stare=(), nove=(), poznato=None, suf=(), nikad=(), odobreno=()):
         return s.spoji(set(stare), set(nove), poznato or {}, set(suf), set(nikad), set(odobreno))
 
+    def test_easylist_samo_cijele_adrese(self):
+        redovi = ['! Last modified: 02 Jan 2027 15:15 UTC', '||ad.com^', '||pop.com^$popup', '||t.com^$third-party', '||put.com/ads^',
+                  '||uslov.com^$domain=a.com', '||slika.com^$image', '||iz.com^', '@@||iz.com^', '||x.iz.com^', '@@||ad.com^$script', 'a.com##.oglas']
+        with tempfile.TemporaryDirectory() as t:
+            p = os.path.join(t, 'e.txt')
+            open(p, 'w', encoding='utf-8').write('\n'.join(redovi))
+            self.assertEqual(s.procitaj_easylist(p), {'ad.com', 'pop.com', 't.com'})
+            self.assertEqual(s.starost(p, datetime.date(2027, 1, 4)), 2)
+
     def test_citanje_reda(self):
         self.assertEqual(s.adresa('0.0.0.0 Zlo.Com # x'), 'zlo.com')
         self.assertEqual(s.adresa('zlo.com.'), 'zlo.com')

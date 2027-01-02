@@ -27,7 +27,7 @@ jobs:
           check popups 20 https://raw.githubusercontent.com/BlockedAd/updates/main/blocklist_popups.txt
           check balkan 50 https://raw.githubusercontent.com/BlockedAd/updates/main/blocklist_balkan.txt
           check version-json 1 https://raw.githubusercontent.com/BlockedAd/updates/main/version.json
-          for l in phishing:300000 porn:500000 gambling:150000 piracy:1000 exceptions:20; do
+          for l in phishing:300000 porn:500000 gambling:150000 piracy:1000 exceptions:20 ads:30000; do
             check "nasa-${l%%:*}" "${l##*:}" "https://raw.githubusercontent.com/BlockedAd/updates/lists/blocklist_${l%%:*}.txt"
           done
           exit $fail

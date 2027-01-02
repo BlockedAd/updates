@@ -1,0 +1,22 @@
+# Ne ulazi u nasu listu reklama: kvari video ili stranicu kad se blokira preko DNS-a.
+imasdk.googleapis.com
+# Prave stranice, skracivaci linkova i alati koje ljudi sami otvaraju (CrUX); pregledano 2. 1. 2027
+adshnk.com
+camonster.com
+cuelinks.com
+dirty.games
+gotrackier.com
+hooligapps.com
+hyros.com
+inrdeals.com
+involve.asia
+kunvertads.com
+linkgrand.com
+logicdate.com
+lokiporn.com
+mrporngeek.com
+sexemulator.com
+shrinkearn.com
+shrtfly.com
+vid123.net
+whatfinger.com
