@@ -49,6 +49,17 @@ jobs:
             push -q --force "https://github.com/$GITHUB_REPOSITORY.git" lists
         env:
           GH_TOKEN: ${{ github.token }}
+      # The app downloads blocklist_popups.txt from the main branch, so the daily ad list goes there.
+      - name: Lista reklama i iskacucih prozora
+        run: |
+          set -eu
+          sh liste/iskacuci.sh izlaz/blocklist_ads.txt blocklist_popups.txt
+          git add blocklist_popups.txt
+          if git diff --cached --quiet; then echo "nema promjena"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Daily ad and pop-up list"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
       - name: Javi gresku
         if: steps.spoji.outputs.kod != '0'
         run: exit 1
